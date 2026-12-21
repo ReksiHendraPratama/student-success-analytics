@@ -1,0 +1,129 @@
+{
+  "features": [
+    "Previous_qualification_grade",
+    "Admission_grade",
+    "Curricular_units_1st_sem_credited",
+    "Curricular_units_1st_sem_enrolled",
+    "Curricular_units_1st_sem_evaluations",
+    "Curricular_units_1st_sem_approved",
+    "Curricular_units_1st_sem_grade",
+    "Curricular_units_1st_sem_without_evaluations"
+  ],
+  "classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "model": "Random Forest",
+  "python": "3.12.16",
+  "versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "metrics": {
+    "Accuracy": 0.6677966101694915,
+    "Macro F1": 0.6116423310225833,
+    "Dropout precision": 0.7166666666666667,
+    "Dropout recall": 0.6056338028169014,
+    "Dropout F1": 0.6564885496183206,
+    "Dropout AP": 0.7740952172270045
+  },
+  "cv_results": [
+    {
+      "model": "Random Forest",
+      "dropout_ap": 0.7975512679249104,
+      "macro_f1": 0.6328010833745223,
+      "dropout_recall": 0.6622575160367881,
+      "dropout_ap_std": 0.02491906704990724
+    },
+    {
+      "model": "Logistic Regression",
+      "dropout_ap": 0.7867906326500361,
+      "macro_f1": 0.6149538502079128,
+      "dropout_recall": 0.6085980369425767,
+      "dropout_ap_std": 0.024873797067883317
+    },
+    {
+      "model": "Histogram Gradient Boosting",
+      "dropout_ap": 0.7803480606932849,
+      "macro_f1": 0.6093367003019227,
+      "dropout_recall": 0.6358644408377773,
+      "dropout_ap_std": 0.029490316132858407
+    },
+    {
+      "model": "Dummy",
+      "dropout_ap": 0.3212771398205196,
+      "macro_f1": 0.22201273668881658,
+      "dropout_recall": 0.0,
+      "dropout_ap_std": 0.0006396952796767184
+    }
+  ],
+  "confusion_matrix": [
+    [
+      348,
+      73,
+      21
+    ],
+    [
+      41,
+      71,
+      47
+    ],
+    [
+      46,
+      66,
+      172
+    ]
+  ],
+  "test_counts": {
+    "Graduate": 442,
+    "Dropout": 284,
+    "Enrolled": 159
+  },
+  "ranges": {
+    "Previous_qualification_grade": {
+      "min": 95.0,
+      "max": 190.0,
+      "median": 133.1
+    },
+    "Admission_grade": {
+      "min": 95.0,
+      "max": 190.0,
+      "median": 126.1
+    },
+    "Curricular_units_1st_sem_credited": {
+      "min": 0.0,
+      "max": 20.0,
+      "median": 0.0
+    },
+    "Curricular_units_1st_sem_enrolled": {
+      "min": 0.0,
+      "max": 26.0,
+      "median": 6.0
+    },
+    "Curricular_units_1st_sem_evaluations": {
+      "min": 0.0,
+      "max": 45.0,
+      "median": 8.0
+    },
+    "Curricular_units_1st_sem_approved": {
+      "min": 0.0,
+      "max": 26.0,
+      "median": 5.0
+    },
+    "Curricular_units_1st_sem_grade": {
+      "min": 0.0,
+      "max": 18.875,
+      "median": 12.285714285714286
+    },
+    "Curricular_units_1st_sem_without_evaluations": {
+      "min": 0.0,
+      "max": 12.0,
+      "median": 0.0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+factor,group,total,dropout,enrolled,graduate,dropout_rate
+Overall,All,4424,1421,794,2209,0.3212025316455696
+Program_studi,Biofuel Production Technologies,12,8,3,1,0.6666666666666666
+Program_studi,Equinculture,141,78,21,42,0.5531914893617021
+Program_studi,Informatics Engineering,170,92,64,14,0.5411764705882353
+Program_studi,Management (evening),268,136,54,78,0.5074626865671642
+Program_studi,Basic Education,192,85,50,57,0.4427083333333333
+Program_studi,Agronomy,210,86,37,87,0.4095238095238095
+Program_studi,Oral Hygiene,86,33,17,36,0.38372093023255816
+Program_studi,Animation and Multimedia Design,215,82,37,96,0.3813953488372093
+Program_studi,Tourism,252,96,41,115,0.38095238095238093
+Program_studi,Advertising and Marketing Management,268,95,48,125,0.35447761194029853
+Program_studi,Management,380,134,108,138,0.3526315789473684
+Program_studi,Social Service (evening),215,71,21,123,0.3302325581395349
+Program_studi,Journalism and Communication,331,101,34,196,0.30513595166163143
+Program_studi,Veterinary Nursing,337,90,75,172,0.26706231454005935
+Program_studi,Communication Design,226,51,42,133,0.22566371681415928
+Program_studi,Social Service,355,65,42,248,0.18309859154929578
+Program_studi,Nursing,766,118,100,548,0.15404699738903394
+Kelompok_kelulusan_sem1,0%,538,493,43,2,0.9163568773234201
+Kelompok_kelulusan_sem1,<50%,310,226,78,6,0.7290322580645161
+Kelompok_kelulusan_sem1,Tidak mengambil unit,180,77,28,75,0.42777777777777776
+Kelompok_kelulusan_sem1,50%–<100%,1668,474,463,731,0.2841726618705036
+Kelompok_kelulusan_sem1,100% atau lebih,1728,151,182,1395,0.08738425925925926
+Biaya_kuliah,Belum mutakhir,528,457,42,29,0.865530303030303
+Biaya_kuliah,Mutakhir,3896,964,752,2180,0.24743326488706366
+Beasiswa,Tidak,3325,1287,664,1374,0.38706766917293234
+Beasiswa,Ya,1099,134,130,835,0.12192902638762511
+Jadwal,Malam,483,207,75,201,0.42857142857142855
+Jadwal,Siang,3941,1214,719,2008,0.30804364374524235
